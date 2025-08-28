@@ -1,0 +1,15 @@
+@"
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+"@ | Out-File -Encoding UTF8 .gitignore
+
